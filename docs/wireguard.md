@@ -67,7 +67,9 @@ Open the Terminal app and copy the config from the Raspberry Pi to a target dire
 
 ### Android / iOS
 
-Just skip to [Connecting to Wireguard](wireguard.md#androidios) below.
+If you can display the QR code on a second screen, follow [Connecting to WireGuard](wireguard.md#androidios) below.
+
+If you only have the phone, copy `configs/<client>.conf` from the PiVPN host over SFTP and import the file in your WireGuard client. For example, on Android, [Mobile SSH](https://mobile-ssh.github.io/docs/port-forwarding/#wireguard-shadowsocks-and-openvpn) can transfer the file over SFTP and import it under **VPN → WireGuard**. The configuration contains the client's private key, so keep it private and remove any temporary copy from the phone after the import.
 
 ## Connecting to Wireguard
 
